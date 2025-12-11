@@ -3,8 +3,9 @@
 [![Java](https://img.shields.io/badge/Java-21-informational?style=flat&logo=java&logoColor=white&color=blue)](https://www.oracle.com/java/)
 [![MySQL](https://img.shields.io/badge/MySQL-8-informational?style=flat&logo=mysql&logoColor=white&color=orange)](https://www.mysql.com/)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-[![GitHub Repo Size](https://img.shields.io/github/repo-size/https://github.com/anju-005/StudentManagementSystem)](https://github.com/anju-005/StudentManagementSystem)
-[![Last Commit](https://img.shields.io/github/last-commit/https://github.com/anju-005/StudentManagementSystem)](https://github.com/anju-005/StudentManagementSystem/commits/main)
+[![GitHub Repo Size](https://img.shields.io/github/repo-size/anju-005/StudentManagementSystem)](https://github.com/anju-005/StudentManagementSystem)
+[![Last Commit](https://img.shields.io/github/last-commit/anju-005/StudentManagementSystem)](https://github.com/anju-005/StudentManagementSystem/commits/master)
+
 
 ---
 
